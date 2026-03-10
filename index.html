@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="icon" type="img/jpg" href="img/abc.jpg">
+</head>
+<body>
+<div class="auth-container">
+  <h2>Login / Signup</h2>
+  <input type="email" id="email" placeholder="Enter Email">
+  <input type="password" id="password" placeholder="Enter Password">
+  <button onclick="signup()">Sign Up</button>
+  <button onclick="login()">Login</button>
+  <p id="auth-msg"></p>
+</div>
+<div class="container" style="display:none;">
+    <h2>Welcome to</h2>
+    <h1>Currency Converter</h1>
+
+    <div class="box">
+        <input type="number" id="amount" placeholder="Enter Amount">
+<div class="row">
+        <select id="from">
+  <option value="BDT">Bangladesh – BDT (৳)</option>
+  <option value="USD">United States – USD ($)</option>
+  <option value="EUR">Eurozone – EUR (€)</option>
+  <option value="INR">India – INR (₹)</option>
+  <option value="PKR">Pakistan – PKR (₨)</option>
+  <option value="LKR">Sri Lanka – LKR (₨)</option>
+  <option value="NPR">Nepal – NPR (₨)</option>
+  <option value="BTN">Bhutan – BTN (Nu.)</option>
+  <option value="CNY">China – CNY (¥)</option>
+  <option value="JPY">Japan – JPY (¥)</option>
+  <option value="KRW">South Korea – KRW (₩)</option>
+  <option value="THB">Thailand – THB (฿)</option>
+  <option value="MYR">Malaysia – MYR (RM)</option>
+  <option value="SGD">Singapore – SGD ($)</option>
+  <option value="IDR">Indonesia – IDR (Rp)</option>
+  <option value="PHP">Philippines – PHP (₱)</option>
+  <option value="VND">Vietnam – VND (₫)</option>
+  <option value="AUD">Australia – AUD ($)</option>
+  <option value="NZD">New Zealand – NZD ($)</option>
+  <option value="CAD">Canada – CAD ($)</option>
+  <option value="GBP">United Kingdom – GBP (£)</option>
+  <option value="CHF">Switzerland – CHF (Fr)</option>
+  <option value="SEK">Sweden – SEK (kr)</option>
+  <option value="NOK">Norway – NOK (kr)</option>
+  <option value="DKK">Denmark – DKK (kr)</option>
+  <option value="RUB">Russia – RUB (₽)</option>
+  <option value="TRY">Turkey – TRY (₺)</option>
+  <option value="SAR">Saudi Arabia – SAR (﷼)</option>
+  <option value="AED">UAE – AED (د.إ)</option>
+  <option value="QAR">Qatar – QAR (﷼)</option>
+  <option value="KWD">Kuwait – KWD (د.ك)</option>
+  <option value="OMR">Oman – OMR (﷼)</option>
+  <option value="EGP">Egypt – EGP (£)</option>
+  <option value="ZAR">South Africa – ZAR (R)</option>
+  <option value="NGN">Nigeria – NGN (₦)</option>
+  <option value="KES">Kenya – KES (KSh)</option>
+  <option value="GHS">Ghana – GHS (₵)</option>
+  <option value="BRL">Brazil – BRL (R$)</option>
+  <option value="ARS">Argentina – ARS ($)</option>
+  <option value="CLP">Chile – CLP ($)</option>
+  <option value="COP">Colombia – COP ($)</option>
+  <option value="MXN">Mexico – MXN ($)</option>
+  <option value="PEN">Peru – PEN (S/)</option>
+  <option value="VEF">Venezuela – VEF (Bs)</option>
+  <option value="PLN">Poland – PLN (zł)</option>
+  <option value="CZK">Czech Republic – CZK (Kč)</option>
+  <option value="HUF">Hungary – HUF (Ft)</option>
+</select>
+  <span class="arrow" onclick="swapCurrency()">⇄</span>
+<select id="to">
+     <option value="SAR">Saudi Arabia – SAR (﷼)</option>
+  <option value="USD">United States – USD ($)</option>
+  <option value="EUR">Eurozone – EUR (€)</option>
+  <option value="BDT">Bangladesh – BDT (৳)</option>
+  <option value="INR">India – INR (₹)</option>
+  <option value="PKR">Pakistan – PKR (₨)</option>
+  <option value="LKR">Sri Lanka – LKR (₨)</option>
+  <option value="NPR">Nepal – NPR (₨)</option>
+  <option value="BTN">Bhutan – BTN (Nu.)</option>
+  <option value="CNY">China – CNY (¥)</option>
+  <option value="JPY">Japan – JPY (¥)</option>
+  <option value="KRW">South Korea – KRW (₩)</option>
+  <option value="THB">Thailand – THB (฿)</option>
+  <option value="MYR">Malaysia – MYR (RM)</option>
+  <option value="SGD">Singapore – SGD ($)</option>
+  <option value="IDR">Indonesia – IDR (Rp)</option>
+  <option value="PHP">Philippines – PHP (₱)</option>
+  <option value="VND">Vietnam – VND (₫)</option>
+  <option value="AUD">Australia – AUD ($)</option>
+  <option value="NZD">New Zealand – NZD ($)</option>
+  <option value="CAD">Canada – CAD ($)</option>
+  <option value="GBP">United Kingdom – GBP (£)</option>
+  <option value="CHF">Switzerland – CHF (Fr)</option>
+  <option value="SEK">Sweden – SEK (kr)</option>
+  <option value="NOK">Norway – NOK (kr)</option>
+  <option value="DKK">Denmark – DKK (kr)</option>
+  <option value="RUB">Russia – RUB (₽)</option>
+  <option value="TRY">Turkey – TRY (₺)</option>
+  <option value="AED">UAE – AED (د.إ)</option>
+  <option value="QAR">Qatar – QAR (﷼)</option>
+  <option value="KWD">Kuwait – KWD (د.ك)</option>
+  <option value="OMR">Oman – OMR (﷼)</option>
+  <option value="EGP">Egypt – EGP (£)</option>
+  <option value="ZAR">South Africa – ZAR (R)</option>
+  <option value="NGN">Nigeria – NGN (₦)</option>
+  <option value="KES">Kenya – KES (KSh)</option>
+  <option value="GHS">Ghana – GHS (₵)</option>
+  <option value="BRL">Brazil – BRL (R$)</option>
+  <option value="ARS">Argentina – ARS ($)</option>
+  <option value="CLP">Chile – CLP ($)</option>
+  <option value="COP">Colombia – COP ($)</option>
+  <option value="MXN">Mexico – MXN ($)</option>
+  <option value="PEN">Peru – PEN (S/)</option>
+  <option value="VEF">Venezuela – VEF (Bs)</option>
+  <option value="PLN">Poland – PLN (zł)</option>
+  <option value="CZK">Czech Republic – CZK (Kč)</option>
+  <option value="HUF">Hungary – HUF (Ft)</option>
+</select>
+</div>
+      <p id="result">        
+        </p> <button onclick="convert()">Convert</button>
+    </div>
+<p id="prediction">Predicted Trend: </p>
+<button id="togglePanel" class="toggle-btn">☰</button>
+<div id="panel" class="panel" style="display:none;">
+    <div class="favorites">
+        <h3>Favorite Currency Pairs</h3>
+        <ul id="favoritesList"></ul>
+        <button class="fav-button" onclick="addFavorite()">Save as Favorite</button>
+    </div>
+    <div class="history">
+        <h3>Conversion History</h3>
+        <ul id="historyList"></ul>
+    </div>
+</div>
+<button id="darkToggle">🌙</button>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

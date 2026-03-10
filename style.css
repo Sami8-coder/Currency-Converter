@@ -1,0 +1,236 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('img/c3.jpg.jpeg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+   background-color: #ffffff;
+   color: #000000;
+}
+.container {
+  background: rgb(52, 23, 72);
+  padding: 25px;
+  width: 100%;
+  max-width: 380px;
+  margin: 80px auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+  text-align: center;
+}
+.container h2 {
+  color: #9805e2;
+}
+.container h1 {
+  color: rgb(198, 110, 209);
+  font-family: 'Inter', sans-serif;
+
+}
+#amount {
+  background-color: rgb(99, 5, 123);
+  color: rgb(255, 255, 255);
+  border: 2px solid rgb(41, 41, 41);
+}
+#from {
+  background-color: rgb(99, 5, 123);
+  color: rgb(255, 255, 255);
+  border: 2px solid rgb(41, 41, 41);
+}
+#to {
+  background-color: rgb(99, 5, 123);
+  color: rgb(255, 255, 255);
+  border: 2px solid rgb(41, 41, 41);
+}
+h1 {
+  margin-bottom: 2%;
+}
+.box input,
+select {
+  width: 93%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #45a049;
+}
+#result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(241, 241, 241);
+  border: 2px solid rgb(41, 41, 41);
+  background-color: rgb(99, 5, 123);
+  padding: 6px;
+  border-radius: 8px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.row select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgb(99, 5, 123);
+  color: white;
+  border: 2px solid rgb(255, 255, 255);
+}
+.arrow {
+  font-size: 24px;
+  color: #12d77b;
+  cursor: pointer;
+  user-select: none;
+}
+.auth-container {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.auth-container input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+}
+.auth-container button {
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+#auth-msg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: red;
+}
+#prediction {
+  position: fixed;         
+  nav-down: 20px;                 
+    top: 20px;
+    left: 20px;             
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff5722;
+  background: #f0f0f0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;           
+  text-align: center;
+  transition: all 0.3s ease;
+}
+#prediction:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+.favorites, .history {
+  background-color: rgb(52, 23, 72);
+  color: #fff;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 360px;
+  box-shadow: 0px 0px 20px rgba(223, 97, 97, 0.2);
+  text-align: center;
+}
+.favorites h3, .history h3 {
+  color: #12d77b;
+  margin-bottom: 10px;
+}
+.favorites ul, .history ul {
+  list-style: none;
+  padding-left: 0;
+  max-height: 150px;   
+  overflow-y: auto;
+}
+.favorites li, .history li {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  background-color: rgb(99, 5, 123);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.favorites li:hover, .history li:hover {
+  background-color: rgb(41, 41, 41);
+}
+.fav-button {
+  background-color: #12d77b;
+  color: #000;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+.fav-button:hover {
+  background-color: #0ec865;
+}
+.toggle-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+
+    background-color: #7ea995;
+    color: #000;
+    border: none;
+
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+.toggle-btn:hover {
+    transform: scale(1.1);
+}
+.panel {
+    position: fixed;
+    top: 60px;
+    right: 20px;
+    background-color: rgb(52, 23, 72);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+    z-index: 999;
+}
+
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+.dark-mode .favorites,
+.dark-mode .history {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+.l{
+  display: flex;
+  justify-content: space-between;
+}
